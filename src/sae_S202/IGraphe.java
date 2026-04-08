@@ -1,6 +1,6 @@
 import java.util.Set;
 
-public interface Graphe {
+public interface IGraphe {
 
     void ajouterSommet(String sommet);
     void ajouterArete(String source, String dest);
