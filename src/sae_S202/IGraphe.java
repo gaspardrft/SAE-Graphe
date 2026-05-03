@@ -1,3 +1,5 @@
+package sae_S202;
+
 import java.util.Set;
 
 public interface IGraphe {

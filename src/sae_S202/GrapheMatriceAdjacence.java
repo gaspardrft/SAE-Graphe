@@ -1,9 +1,11 @@
+package sae_S202;
+
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-public class GrapheMatriceAdjacence implements Graphe {
+public class GrapheMatriceAdjacence implements IGraphe {
 
     private final Set<String> sommets;
 
