@@ -1,4 +1,4 @@
-package sae_S202;
+package sae_S202_sprint1;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

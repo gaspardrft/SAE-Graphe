@@ -1,4 +1,4 @@
-package sae_S202;
+package sae_S202_sprint1;
 
 import java.util.HashMap;
 import java.util.HashSet;
